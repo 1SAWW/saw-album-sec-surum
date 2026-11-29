@@ -1,6 +1,6 @@
 {
-    "version":  "4.3.1",
-    "notes":  "Performans ayarlari: Ayarlar \u003e Performans bolumunden GPU hizlandirmayi ve islemci cekirdek sayisini secebilirsiniz. Donma yasayanlar icin tam donanim kullanimi.",
-    "win":  "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.1/SAWAlbumSelect.exe",
-    "mac":  "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.1/SAW-Album-Sec-v4.3.1-mac.tar.gz"
+  "version": "4.3.1",
+  "notes": "Performans ayarları\n\nAyarlar > Performans bölümünden GPU hızlandırmasını ve görüntü işleme için kullanılacak işlemci çekirdeği sayısını seçebilirsiniz. Bazı değişiklikler yeniden başlatıldıktan sonra tam etkili olur.",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.1/SAW-Album-Sec-v4.3.1-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.1/SAW-Album-Sec-v4.3.1-mac.tar.gz"
 }
