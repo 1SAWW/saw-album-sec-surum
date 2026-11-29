@@ -1,6 +1,6 @@
 {
-  "version": "4.2.1",
-  "notes": "Önizleme ve performans güncellemesi\n\n- Kontrol ekranında eşleşen fotoğrafların küçük resimleri kodların yanında gösterilir.\n- Renk Stüdyosu, renk ayarlarını fotoğrafın tam piksel boyutunda gösterir.\n- Albüm Tasarla’da küçük resimler önce yüklenir. Benzerlik ve netlik analizi arka planda tamamlanır.\n- Büyük arşivlerde küçük resimler ihtiyaç oldukça yüklenir. Eski önizleme işleri seçim değiştiğinde iptal edilir.",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.2.1/SAW-Album-Sec-v4.2.1-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.2.1/SAW-Album-Sec-v4.2.1-mac.tar.gz"
+    "version":  "4.3.0",
+    "notes":  "Cevrimici lisans etkinlestirme eklendi: QR ile aninda, bilgisayarinizda port acilmadan. Cevrimdisi etkinlestirme eskisi gibi calisir.",
+    "win":  "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.0/SAWAlbumSelect.exe",
+    "mac":  "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.0/SAW-Album-Sec-v4.3.0-mac.tar.gz"
 }
