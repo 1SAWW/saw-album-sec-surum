@@ -1,6 +1,6 @@
 {
-  "version": "4.3.1",
-  "notes": "Performans ayarları\n\nAyarlar > Performans bölümünden GPU hızlandırmasını ve görüntü işleme için kullanılacak işlemci çekirdeği sayısını seçebilirsiniz. Bazı değişiklikler yeniden başlatıldıktan sonra tam etkili olur.",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.1/SAW-Album-Sec-v4.3.1-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.1/SAW-Album-Sec-v4.3.1-mac.tar.gz"
+  "version": "4.3.2",
+  "notes": "## QR aktivasyon düzeltmesi\n\n- Windows ve macOS kurulum paketlerinde telefonla QR etkinleştirme oturumunun açılmasını engelleyen bir hata giderildi.\n- Uygulama, etkinleştirme isteğinin alanlarını paketleme ayarlarından bağımsız olarak yazıyor.\n- macOS arşivi Apple Silicon ve Intel sürümlerini içeriyor.",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.2/SAW-Album-Sec-v4.3.2-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.2/SAW-Album-Sec-v4.3.2-mac.tar.gz"
 }
