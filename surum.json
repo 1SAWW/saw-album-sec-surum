@@ -1,6 +1,6 @@
 {
-  "version": "4.3.2",
-  "notes": "## QR aktivasyon düzeltmesi\n\n- Windows ve macOS kurulum paketlerinde telefonla QR etkinleştirme oturumunun açılmasını engelleyen bir hata giderildi.\n- Uygulama, etkinleştirme isteğinin alanlarını paketleme ayarlarından bağımsız olarak yazıyor.\n- macOS arşivi Apple Silicon ve Intel sürümlerini içeriyor.",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.2/SAW-Album-Sec-v4.3.2-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.2/SAW-Album-Sec-v4.3.2-mac.tar.gz"
+  "version": "4.3.3",
+  "notes": "## Lisans etkinleştirme ve satıcı kontrolü\n\n- Telefonla QR onayından sonra lisans Hostinger’da imzalanır.\n- Yerel makineye özel anahtarlar internet olmadan etkinleştirilebilir.\n- Etkin lisans çevrimdışı çalışır. Satıcı iptali, uygulamanın sonraki başarılı sunucu kontrolünde uygulanır.\n- Satıcı panelinde lisans durumu ve son çevrimiçi kontrol zamanı görüntülenir.\n- Satın alma kodu alanı hazır. Sanal POS bağlantısı ayrı bir güncellemeyle açılacak.\r\n",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.3/SAW-Album-Sec-v4.3.3-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.3/SAW-Album-Sec-v4.3.3-mac.tar.gz"
 }
