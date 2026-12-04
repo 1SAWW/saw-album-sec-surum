@@ -1,6 +1,6 @@
 {
-  "version": "4.3.4",
-  "notes": "## Bakım ve lisans altyapısı sağlamlaştırma\n\n- Lisans doğrulama altyapısı sağlamlaştırıldı; günlük kullanım ve mevcut lisanslar değişmeden korunur, yeniden etkinleştirme gerekmez.\n- Satıcı paneli, iyzico ödeme, QR aktivasyonu ve Google Authenticator akışları korunur.\n",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.4/SAW-Album-Sec-v4.3.4-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.4/SAW-Album-Sec-v4.3.4-mac.tar.gz"
+  "version": "4.3.5",
+  "notes": "## Albüm Tasarla\n\nÖzel ölçü alanında her kutunun üstüne **En** ve **Boy** etiketi eklendi. Ölçü birimi santimetre.\r\n\r\n### SHA-256\r\n- SAW-Album-Sec-v4.3.5-Windows-Setup.exe · B66406078FC8B4470FC17B45385B36ACDDA97B6B675AE99C089ED1B6A945BDEF\r\n- SAW-Album-Sec-v4.3.5-mac.tar.gz · 6E5BF1C9060CBC8AFF11FD38D1CB2EAE343D9D21A7B3F2672AF4441151B43365\r\n",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.5/SAW-Album-Sec-v4.3.5-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.5/SAW-Album-Sec-v4.3.5-mac.tar.gz"
 }
