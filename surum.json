@@ -1,8 +1,8 @@
 {
-  "version": "5.0.2",
-  "notes": "## Açılış sesi düzeltmesi\n- Güncellemeden sonraki ilk açılışta Yenilikler penceresinin açılış sesini ikinci kez tetiklemesi giderildi.\n- Mevcut açılış sesi korunarak uzun sessiz kuyruk kısaltıldı ve ses açılıştan önce belleğe alındı.\n\n5.0.1 kullanıcıları **Hakkında → Güncelleştirmeleri Denetle → Uygulamada İndir** ile bu sürümün paketini indirebilir.\n\nWindows paketi 64 bit .exe, macOS paketi Apple Silicon ve Intel için tek .tar.gz arşividir. macOS paketi Apple noter onaylı değildir.\n\n### SHA-256\n- SAW-Album-Sec-v5.0.2-Windows-Setup.exe · 32DBA668079C60DB7CC9807FA8AF6AE9805091B3F441405DD20FBF73D116D2D8\n- SAW-Album-Sec-v5.0.2-mac.tar.gz · ABDFF4B6B7F9EE46CE0D249680C8F1B35168609E9CEF284A038A6DFC7A9FC411\n",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.2/SAW-Album-Sec-v5.0.2-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.2/SAW-Album-Sec-v5.0.2-mac.tar.gz",
-  "winSha256": "32DBA668079C60DB7CC9807FA8AF6AE9805091B3F441405DD20FBF73D116D2D8",
-  "macSha256": "ABDFF4B6B7F9EE46CE0D249680C8F1B35168609E9CEF284A038A6DFC7A9FC411"
+  "version": "5.0.3",
+  "notes": "## Tek tıklamayla güncelleme\n\n- **Hakkında → Güncelleştirmeleri Denetle → Şimdi Güncelle** paketi indirir, SHA-256 ile doğrular ve kurulumu başlatır.\n- Kurulum, açık uygulama kapandıktan sonra devam eder ve yeni sürümü açar. Windows işletim sistemi yeniden başlatılmaz.\n- macOS güncellemesi mevcut uygulamanın konumunu korur ve dosya değiştirme başarısız olursa önceki kopyayı geri yüklemeyi dener.\n\n5.0.2 ve önceki sürümlerde bu paketi indirip bir kez elle kurun. Tek tıklamayla kurulum, 5.0.3’ten sonraki sürüme geçerken kullanılabilir.\n\n### SHA-256\n- SAW-Album-Sec-v5.0.3-Windows-Setup.exe · EBE4EEE2D2F18AE1402965352243A9B13FFAF4863B02A2001E4574F6F9AC4417\n- SAW-Album-Sec-v5.0.3-mac.tar.gz · 0FDA83F4B07FE150D175AA68F971BEAA7BAD9408494716B1136055353A0785BD\n",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.3/SAW-Album-Sec-v5.0.3-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.3/SAW-Album-Sec-v5.0.3-mac.tar.gz",
+  "winSha256": "EBE4EEE2D2F18AE1402965352243A9B13FFAF4863B02A2001E4574F6F9AC4417",
+  "macSha256": "0FDA83F4B07FE150D175AA68F971BEAA7BAD9408494716B1136055353A0785BD"
 }
