@@ -1,6 +1,6 @@
 {
-  "version": "4.3.5",
-  "notes": "## Albüm Tasarla\n\nÖzel ölçü alanında her kutunun üstüne **En** ve **Boy** etiketi eklendi. Ölçü birimi santimetre.\r\n\r\n### SHA-256\r\n- SAW-Album-Sec-v4.3.5-Windows-Setup.exe · B66406078FC8B4470FC17B45385B36ACDDA97B6B675AE99C089ED1B6A945BDEF\r\n- SAW-Album-Sec-v4.3.5-mac.tar.gz · 6E5BF1C9060CBC8AFF11FD38D1CB2EAE343D9D21A7B3F2672AF4441151B43365\r\n",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.5/SAW-Album-Sec-v4.3.5-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v4.3.5/SAW-Album-Sec-v4.3.5-mac.tar.gz"
+  "version": "5.0.0",
+  "notes": "## Albüm Tasarla\n- Görsel şablon galerisi ve fotoğraflarla canlı önizleme. Yeni panorama, kontak baskı, film şeridi ve kolaj düzenleri.\n- Fotoğraftan yeni sayfa başlatma, sayfa sırasını değiştirme ve fotoğrafları koruyarak yerleşimi değiştirme.\n- Kaynak fotoğraf üzerinden kırpma, sayfa ortası ve hizalama çizgileri. Hazır ölçüler boy × en sırasıyla gösterilir.\n- Müşteri onayı için PDF ve katmanlı PSD dışa aktarımı. Baskı kılavuzlarında bitmiş ölçü ve taşma dahil PSD ölçüsü.\n\n## Kontrol, performans ve ses\n- Her tuşta çalışan klasör araması, daha hafif aday önizlemeleri, tekerlekle yakınlaştırma ve sürükleyerek gezinme.\n- Renk Stüdyosu’nda sahneye göre otomatik ton; donanımı yeniden tarama ve işlemci profilleri.\n- Earshot ile üretilen menü, Temizle, fotoğraf onayı ve tüm seçimleri tamamlama sesleri.\n\n## Kurulum\n- Windows: 64 bit kurulum dosyası (.exe).\n- macOS: Apple Silicon ve Intel için tek arşiv (.tar.gz). Arşivi açıp içindeki Kur.command dosyasını kullanın. Paket Apple noter onaylı değildir.\n\n### SHA-256\n- SAW-Album-Sec-v5.0.0-Windows-Setup.exe · 2BCB72A69C3BAACF0F3B265317F67CD3A6F93AC7FAEE4586CF74F37D25EB9E0A\n- SAW-Album-Sec-v5.0.0-mac.tar.gz · A3AC070FDA448A20E6A00ED895A323177722FF83CA1AF596C48FD3FEA272904B\n",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.0/SAW-Album-Sec-v5.0.0-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.0/SAW-Album-Sec-v5.0.0-mac.tar.gz"
 }
