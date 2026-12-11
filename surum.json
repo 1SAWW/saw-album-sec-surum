@@ -1,8 +1,8 @@
 {
-  "version": "5.0.3",
-  "notes": "## Tek tıklamayla güncelleme\n\n- **Hakkında → Güncelleştirmeleri Denetle → Şimdi Güncelle** paketi indirir, SHA-256 ile doğrular ve kurulumu başlatır.\n- Kurulum, açık uygulama kapandıktan sonra devam eder ve yeni sürümü açar. Windows işletim sistemi yeniden başlatılmaz.\n- macOS güncellemesi mevcut uygulamanın konumunu korur ve dosya değiştirme başarısız olursa önceki kopyayı geri yüklemeyi dener.\n\n5.0.2 ve önceki sürümlerde bu paketi indirip bir kez elle kurun. Tek tıklamayla kurulum, 5.0.3’ten sonraki sürüme geçerken kullanılabilir.\n\n### SHA-256\n- SAW-Album-Sec-v5.0.3-Windows-Setup.exe · EBE4EEE2D2F18AE1402965352243A9B13FFAF4863B02A2001E4574F6F9AC4417\n- SAW-Album-Sec-v5.0.3-mac.tar.gz · 0FDA83F4B07FE150D175AA68F971BEAA7BAD9408494716B1136055353A0785BD\n",
-  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.3/SAW-Album-Sec-v5.0.3-Windows-Setup.exe",
-  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.3/SAW-Album-Sec-v5.0.3-mac.tar.gz",
-  "winSha256": "EBE4EEE2D2F18AE1402965352243A9B13FFAF4863B02A2001E4574F6F9AC4417",
-  "macSha256": "0FDA83F4B07FE150D175AA68F971BEAA7BAD9408494716B1136055353A0785BD"
+  "version": "5.0.4",
+  "notes": "Shopier lisans anahtarıyla e-posta doğrulaması ve tek cihazda etkinleştirme. Windows açılış sesinin tamponu artırıldı.",
+  "win": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.4/SAW-Album-Sec-v5.0.4-Windows-Setup.exe",
+  "mac": "https://github.com/1SAWW/saw-album-sec-surum/releases/download/v5.0.4/SAW-Album-Sec-v5.0.4-mac.tar.gz",
+  "winSha256": "10AB7B89A089E034F7E42A9ADFC433125BB00CF46FC3D07C616EB1769FBEDCCB",
+  "macSha256": "4BDDDEDC16B4FD0B1CFE39CEE827C72AA37F94F0B5A1543F5FD187EA328A02B7"
 }
