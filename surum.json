@@ -1,8 +1,8 @@
 {
-  "version": "5.0.6",
-  "notes": "Kontrol ekranında toplu RAW veya JPG seçimi ve tek adımda geri alma.",
-  "win": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.6/SAW-Album-Sec-v5.0.6-Windows-Setup.exe",
-  "mac": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.6/SAW-Album-Sec-v5.0.6-mac.tar.gz",
-  "winSha256": "DF207DFFD56D70D6325EF6BE43376FD22C06B231435427BEAF61F2ED2E909E2B",
-  "macSha256": "FAA3FA3DC306432818BA1B29A0148084B6CA23C86A8B955DA43E80CC6F936F04"
+  "version": "5.0.7",
+  "notes": "Arka planda otomatik güncelleme denetimi ve kullanıcı onayıyla kurulum.",
+  "win": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.7/SAW-Album-Sec-v5.0.7-Windows-Setup.exe",
+  "mac": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.7/SAW-Album-Sec-v5.0.7-mac.tar.gz",
+  "winSha256": "BAAAF5649339D609A1063005EFFAD4FC03C4D5DC1408A0EBC7E403FBB4E35788",
+  "macSha256": "8CE550CA4F3F916EBEC5BF5794E95C8FA98005422C7F2C8227BD67F516773488"
 }
