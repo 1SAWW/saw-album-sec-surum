@@ -1,8 +1,8 @@
 {
-  "version": "5.0.7",
-  "notes": "Arka planda otomatik güncelleme denetimi ve kullanıcı onayıyla kurulum.",
-  "win": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.7/SAW-Album-Sec-v5.0.7-Windows-Setup.exe",
-  "mac": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.7/SAW-Album-Sec-v5.0.7-mac.tar.gz",
-  "winSha256": "BAAAF5649339D609A1063005EFFAD4FC03C4D5DC1408A0EBC7E403FBB4E35788",
-  "macSha256": "8CE550CA4F3F916EBEC5BF5794E95C8FA98005422C7F2C8227BD67F516773488"
+  "version": "5.0.8",
+  "notes": "7 günlük ücretsiz denemede klasöre ayırma, renk ve albüm çıktısı için ayrı 10 hak.",
+  "win": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.8/SAW-Album-Sec-v5.0.8-Windows-Setup.exe",
+  "mac": "https://www.xn--sawalbmseim-u9a3y.com/downloads/v5.0.8/SAW-Album-Sec-v5.0.8-mac.tar.gz",
+  "winSha256": "F266B20C9EA017A0C3D0B84705A7BA26CC69221E612093AEBDA13E6E31D47F39",
+  "macSha256": "790B0EE769FCDB3A2C238C011F1A2E86796D0FE5FF662CC522B30A69FCCDD176"
 }
